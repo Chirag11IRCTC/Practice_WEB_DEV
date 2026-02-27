@@ -1,0 +1,60 @@
+span{
+background-color: rgb(70, 9, 9);
+display: inline-block ;
+/* position : sticky ;
+top :10px ;
+left : 0px ; */
+/* z-index: 2 ;     */
+margin : 5px ;
+width : fit-content ;
+height: fit-content ;
+}
+
+
+body 
+{
+    background-color: pink;
+    /* height : 300% ;
+    width : 300% ; */
+    overflow : auto ;
+
+}
+
+
+main{
+    background-color: white  ;
+    display : block ;
+    height :  50vh ;
+
+}
+
+div{
+    background-color: maroon;
+    display: flex ; 
+    height : 50vh;
+    width : 80vw ;
+    overflow : auto ;
+    flex-flow : row wrap;
+    justify-content : center;
+    align-items : center ; 
+    align-content: center;
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+

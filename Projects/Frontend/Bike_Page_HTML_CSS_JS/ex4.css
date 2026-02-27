@@ -1,0 +1,20 @@
+:root
+{--pcolor : rgba(63, 246, 18, 0.941); 
+ --scolor : rgb(9, 135, 35) ;   
+
+
+
+}
+
+
+
+
+
+
+nav{
+    background-color: var(--pcolor);
+    width  : 100% ;
+    height: 20% ;
+
+}
+

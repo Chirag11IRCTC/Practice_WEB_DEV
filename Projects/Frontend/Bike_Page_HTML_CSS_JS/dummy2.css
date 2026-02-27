@@ -1,0 +1,265 @@
+body 
+{height : 100vh ;
+width : 100vw ;
+z-index : 0 ;
+background-color: yellow ;
+position : absolute ;
+display: flex;
+flex-wrap: wrap;
+justify-content: center ;
+align-items: center;
+}
+
+/* 
+.main
+{ width : 60% ;
+  height : 70vh ;
+  display : flex ;
+  flex-flow: row wrap ;
+  display: flex;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 3;
+  background-color: red ;  
+  justify-content: center ;
+  align-content: center; 
+  align-items: center ;
+  
+ 
+}*/
+
+/* .div1
+{background-color : blue ;
+ width : 20% ;
+ height: 10% ;
+ color : white ;
+ position : relative;
+ z-index: 5 ; 
+ padding  :  2px ; 
+ margin : 2px ;
+
+
+
+}
+.div2
+{
+
+background-color: rgba(0, 0, 0, 1);
+ width : 20% ;
+ height: 10% ;
+ color : white ;
+ position : absolute ;
+ z-index: 3 ; 
+ padding  :  2px ; 
+ margin : 2px ;
+}
+.span1
+{ background-color: pink ;
+  z-index : 5 ;
+  position : relative ;
+  width : 20% ;
+  height: 10% ;
+  padding  :  2px ; 
+  margin : 2px ;
+  right : 200px ;
+}  */
+/* .main
+{ width : 100vw ;
+  height : 70vh ;
+  display : flex ;
+  flex-flow: row wrap ;
+ 
+
+ 
+}
+
+
+.div1
+{background-image: url('bmw-1313343_1280.jpg');
+ opacity : 0.3 ;   
+ object-fit: contain ;
+ z-index : 1 ;
+ width : 100% ;
+ height : 100% ;
+ position : relative ;
+ 
+}
+
+
+.div2
+{z-index : 2 ;
+    background: radial-gradient(circle at center , rgba(255, 255, 255, 0.8) , rgba(0, 0, 0, 0.4) ); 
+  width : 100% ;
+  height : 100% ;
+  position : relative ;
+  bottom : 438px ;
+ 
+} */
+
+/* 
+.footer
+{ background: linear-gradient(
+    to right,
+    rgba(33, 13, 22, 1) 16%,
+    rgba(184, 40, 105, 1),
+    rgba(229, 9, 20, 1),
+    rgba(184, 40, 105, 1),
+    rgba(33, 13, 22, 1) 84%
+)  ;    
+background-image: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), initial ; 
+background-position-x: initial, initial;
+background-position-y: initial, initial;
+background-size: initial, initial;
+background-repeat: initial, initial;
+background-attachment: initial, initial;
+background-origin: initial, initial;
+background-clip: initial, initial; 
+background-color: black;     
+height : 30vh ;
+
+
+} */
+/* 
+.radial-gradient
+{background:  radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.1) 80%, rgba(0, 0, 0, 0.1) 100%);} */
+
+
+/* .main{
+  background-color: red ;
+  position: absolute ;
+  z-index : 5 ;
+} */
+
+.main
+{ width: 60%;
+  height : 30% ;
+
+  background-color: red ;
+  display:  flex ;
+  flex-wrap: wrap ;
+  position: relative ;
+  z-index: 1 ;
+
+  justify-content: center ;
+  align-content: center;
+}
+
+/* 
+.selectCountry
+{width : 20% ;
+height :12% ;
+padding : 1px;
+margin : 4px ;
+}
+
+.selectMovies
+{
+  width : 20% ;
+  height :12% ;
+  padding : 1px;
+  margin : 4px ;
+
+
+} */
+
+
+
+.div1
+{background-color: blue;
+ width : 150px ;
+ height : 150px ;
+ display :flex ;
+ flex-flow : row wrap ;
+ justify-content: center;
+ align-content: center ;
+ position : absolute;
+ z-index : 2 ; 
+} 
+
+.span
+{
+background-color : pink ;
+ margin :2px ;
+ width : 50px ;
+ height : 20px ;
+  position : absolute ;
+  z-index: 3; 
+  right : 0px ;
+}
+
+.moveRight
+{animation : moveRight 2s 1 0ms linear normal forwards ;  
+}
+
+@keyframes moveRight
+{
+  0% {
+    right : initial ;
+  }
+  100% {right : -50px ;
+       }
+}
+
+.body 
+{position : absolute ;
+ display : flex ; 
+ flex-wrap: wrap;
+ justify-content: center;
+ align-content: center ;
+ background-color: pink;
+
+
+}
+
+.container
+{background-color: red;
+position : relative ;
+display : flex ;
+flex-flow : row wrap  ;
+justify-content: center ;
+align-content: center;
+width : 300px ;
+height : 300px ;
+
+}
+
+
+.card
+{background-color : blue;
+position : relative ;
+min-width: 100px ;
+min-height: 100px ;
+transition  : transform 2s  ease  forwards ;
+
+}
+
+
+.moveRight
+{transform : translateX("45") ;
+
+}
+
+.increaseSize
+{min-height : 250px ;
+
+}
+
+
+@keyframes moveRight1
+{from
+ {}
+ to
+ {right : 50px ; 
+
+
+ }
+
+
+
+}
+
+.moveRightAnimation{
+
+  animation : moveRight1 2s 1 0ms linear normal forwards ;
+
+}

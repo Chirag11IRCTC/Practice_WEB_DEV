@@ -1,0 +1,13 @@
+div p:nth-child(1){
+background-color: yellow;
+color : red ;
+} 
+
+
+
+
+p~p{
+
+    background-color: blue;
+    color : white ;
+}

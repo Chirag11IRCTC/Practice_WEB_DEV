@@ -1,0 +1,104 @@
+:root{
+ --h : 200px ; 
+  --u : 10 ;
+
+}
+
+
+
+
+
+
+
+
+*{
+padding : 0px ;
+box-sizing: border-box;
+}
+body{
+display : flex ;
+
+
+}
+
+
+main{
+    background-color: skyblue;
+    display: flex ;
+    flex-flow: row wrap;
+    position : relative ;
+    width : 100% ;
+    height : 50vh ;
+    
+}
+
+main>span
+{
+    background-color: red ;
+    display: inline-block ;
+    width : 50px ;
+    height: 50px;
+    border: 1px solid black;
+    border-radius : 50% ;
+    /* align-items : center ; */
+    align-content: center;
+    /* justify-content: center ; */
+    text-align: center; 
+    position : absolute ;
+    bottom : var(--h) ;
+    /* animation-name: translate_x , translate_y;
+    animation-duration: 2s ;
+    animation-timing-function: cubic-bezier(0.5, 0, 1, 1) ;
+    animation-delay: 0s;
+    animation-iteration-count: 5;
+    animation-play-state: running ; */
+    /* animation-fill-mode: forwards; */
+
+    animation: translate_x 2s linear 0s 5 normal none ,
+                translate_y 2s cubic-bezier(0.5, 0, 1, 1)  0s 5 normal none ;
+               
+
+}
+
+
+
+
+@keyframes translate_y
+{0%{
+
+}
+50%
+{bottom : 0px ;
+}
+100%
+{bottom : var(--h) ;
+}
+
+}
+
+@keyframes translate_x
+{0%{
+
+}
+20%{
+    transform: translateX(20px) ;
+  } 
+40%{
+    transform: translateX(20px) ;
+  } 
+60%{
+    transform: translateX(20px) ;
+  } 
+80%{
+    transform: translateX(20px) ;
+  } 
+100%{
+    transform: translateX(20px) ;
+  } 
+}
+
+
+
+
+
+

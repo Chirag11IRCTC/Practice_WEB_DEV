@@ -1,0 +1,66 @@
+body
+{overflow : scroll;
+
+
+}
+
+
+
+div.flex_container 
+{
+ background-color: darkblue;
+ padding-top : 50px ;
+ display : flex ;
+ flex-direction: row ;
+ /* justify-content : space-evenly ;     */
+ position :static; 
+  height : 500vh ;
+  width : 500vw ;
+  left : 25vw ;
+
+   
+}
+
+div.flex_box
+{height : 2.5% ;
+ width : 2.5% ;   
+ opacity : 0.5 ;
+
+}
+
+
+#fb11
+{background-color: lightblue;
+  position : absolute ; 
+height : 10% ; 
+
+  /* top : 79% ; */
+  z-index : 3 ;
+  left : 100px ;
+  top : 100px ;
+}
+
+#fb12
+{background-color: green ;
+  position : fixed ; 
+ height : 10% ;
+  z-index : 2 ;
+  /* left : initial; */
+  left : 200px ;
+  top : 200px ;
+}
+
+
+#fb13
+{background-color: red;
+  position : sticky ; 
+  top : 100px ;
+  left : 0px ;
+  z-index : 1 ;
+}
+
+#fb14
+{background-color: yellow ;
+ /* position : static ; */
+ z-index : 0 ;
+}

@@ -1,0 +1,45 @@
+:root{
+    
+}
+
+
+
+body
+{display: flex ;
+ flex-flow: row wrap ;
+ justify-content: center ;
+ align-content: center ;
+ align-items: center ;
+
+
+
+}
+main
+{background-color: black ;
+ width: 50% ;
+ height : 20rem ;
+ display: flex ;
+ flex-flow: row wrap ;
+ 
+
+}
+
+.display
+{   display : inline ;
+    background-color: grey ;
+    height : 14% ;
+    width :  96% ;
+}
+
+
+.span {
+    color : white ; 
+    background-color: rgba(169, 169, 169, 0.411);
+    width : 20% ;   
+    height : 12.5% ;
+}
+
+
+.lightgrey{
+    background-color: lightgray;
+}

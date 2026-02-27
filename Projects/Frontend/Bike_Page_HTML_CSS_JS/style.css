@@ -1,0 +1,56 @@
+body{
+    text-align : center ;
+    display : flex ;
+    flex-direction : row ;
+    justify-content: center ;
+    height : 100vh ;
+    width : 100vw ; 
+    /* background : radial-gradient(circle , white , lightpink) */
+     background-image: url("bmw-1313343_1280.jpg");
+     background-size : cover;
+     background-repeat: no-repeat ;
+     background-position: center ;
+
+}
+
+div.bodyclass
+{   
+    height : 80% ;
+    width : 50% ;
+    opacity: 0.6 ;
+    
+}
+
+div.form_container
+{width : 50vw ;
+ height : 80vw ;
+ background : radial-gradient(circle , white , grey);   
+ border-radius: 7%;
+ display : flex ;
+ flex-direction: column ;
+ align-items : center ;
+
+
+
+}
+
+div.formdata
+{
+ width : 80% ;
+ padding : 20px ;
+ opacity : 1 ;
+ border-radius : 7% ;
+
+}
+
+#name
+{padding-top : 35px ;
+
+}
+
+ .input:hover
+{transform : scale(1.03) ;
+  
+    
+
+} 

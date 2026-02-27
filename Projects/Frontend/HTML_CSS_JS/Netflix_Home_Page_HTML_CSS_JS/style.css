@@ -1,0 +1,761 @@
+*{padding: 0px;
+  margin:0px ;    
+  color : white ; 
+
+}
+
+body
+{width : 100vw ; 
+  height : fit-content ;
+  position: absolute;
+  /* overflow : hidden ; */
+  z-index: 0 ;
+ overflow-y : auto ;
+ overflow-x: hidden;
+ background-color: black ;
+ position: relative;
+ 
+}
+
+
+.text
+{
+  position : relative ;
+  z-index : 3 ;
+  text-align: center;
+
+ 
+}
+
+.netflixSVG{
+  /* margin : 30px ;   */
+  padding-top : 15px ;
+  padding-left: 15px ;
+  width :24%;
+  min-width : 117px ;
+  min-height: 52px ;
+  z-index : 3 ; 
+  position: absolute ;
+  left : 0px ;
+  top :  2px  ;
+
+
+  
+}
+
+
+.headerDiv{
+background-image: url('headerbackgroundimg1.jpg');
+
+display : flex ;
+flex-flow: column wrap ;
+width : 100vw;
+min-width: 280px ;
+height: 110vh;
+min-height : 486px ;
+z-index: 0 ;
+/* position : absolute ; */
+position : relative;
+}
+
+
+.headerFirstDiv
+{display : flex ;
+flex-flow: row wrap;
+z-index: 0 ;
+/* position : absolute ; */
+position : relative;
+width : 100% ;
+height : 25% ;
+
+}
+
+
+.span1
+{width : 65% ;
+  min-width : 150px ;
+ height : 52px ;
+padding : 2px ;  
+display : flex ;
+flex-flow: row-reverse wrap ;
+/* position : absolute ; */
+/* justify-content: center ; */
+position :absolute ;
+top : 2px ;
+right : 13px ;
+z-index: 0;
+
+}
+.selectLanguage
+{background-color: rgba(0 , 0 , 0 , 0 ) ;
+ height : 73% ;
+ width :   12%;
+ min-width: 70.5px ;
+ padding : 2px ;
+ margin : 10px ;
+ border : 1.5px solid white ;
+ border-radius : 5px ;
+ /* position: absolute ; */
+ /* right  : 40px ; */
+ position : relative;
+ z-index: 3 ;
+
+}
+
+.signIn
+{background-color: red ;
+ height : 73% ;
+ width :  10%;
+ min-width: 65.3px;
+ min-height: 38px ;
+
+ padding : 2px ;
+ margin : 10px ;
+ border : 1.5px solid red ;
+ border-radius : 5px ;
+ /* position : absolute; */
+ position : relative;
+ z-index: 3;
+
+
+}
+
+.headerSecondDiv
+{ display : flex ;
+  flex-flow: column wrap;
+  height : 75% ;
+  width : 100% ;
+
+  position : relative;
+  z-index: 0 ;
+  align-content: center;
+  align-items: center ;
+}
+
+
+
+
+
+.email
+{height : 7.5% ;
+  width : 20% ;
+  min-width: 240.80px ;
+  min-height: 41.6px ;
+  max-height: 41.6px ;
+ background-color: rgba(0 , 0 , 0 , 0.7 ) ;
+ border : 1px  solid  rgba(255, 255, 255, 0.888) ;
+ border-radius: 5px ;
+ padding: 4px ;
+ margin: 4px ;
+font-size: 15px;
+filter: brightness(9);
+position : relative;
+z-index: 3;
+
+}
+
+.getStarted1
+{background-color: red;
+ display : flex ;
+ flex-flow: row wrap ;
+ align-items: center ;
+ border : 1px solid darkred ;
+ border-radius: 5px ;
+ padding : 4px ;
+ margin : 4px ;  
+height : 7.5% ;
+width : 9% ;
+/* gap : 4px ; */
+min-width: 120px ;
+min-height: 43px;
+text-align: center ;
+font-size: 16px ;
+position : relative;
+z-index: 3 ;
+}
+
+.getStarted1SVG
+{position : relative ;
+  right : 0px ;
+  width : 25% ;
+  height : 100% ;
+}
+
+.layer2Div
+{z-index : 0 ;
+ width : 100vw ; 
+  height : 105vh ;
+  min-height: 480px ;
+ position : absolute ; 
+ background: radial-gradient(circle at center , rgba(255, 255, 255, 0.35)  , rgba(0, 0, 0, 0.75));
+}
+
+
+ 
+/* .first_Div
+{  width : 506.88px ;
+  height : 100% ;
+ position : relative ;
+ min-width: 0px;
+ flex-shrink: 5 ;
+}
+
+.third_Div
+{  width : 506.88px ;
+  height : 100% ;
+ position : relative ;
+min-width: 0px ;
+flex-shrink: 5 ;
+} */
+
+/* .second_Div
+{  width : 33% ;
+  height : 100% ;
+ position : relative ;
+  background-color: red ;
+  display : flex ;
+  flex-flow: column wrap;
+
+ align-items:   center   ;
+ align-content: center ; 
+ justify-content : center;
+ justify-items: center ; 
+ /* min-width: 406.3px ; */
+ /* min-width : fit-content;} */
+
+
+
+.flex-row
+{display : flex ;
+ flex-flow : row wrap ;
+
+}
+
+
+.flex-col
+{display : flex ;
+  flex-flow : column wrap ;
+
+}
+
+
+
+
+
+.layer1Div
+{ width : 105% ;
+  height : 24% ;
+  padding : 2px ;
+
+
+  position : absolute ;
+  bottom : 0px ;
+  z-index : 1;
+  display: flex;
+  flex-flow: row wrap ;
+  align-items: flex-end ;
+  background: linear-gradient(
+    to right,
+    rgba(33, 13, 22, 1) 16%,
+    rgba(184, 40, 105, 1),
+    rgba(229, 9, 20, 1),
+    rgba(184, 40, 105, 1),
+    rgba(33, 13, 22, 1) 84%
+) ;
+border-top-left-radius: 45% ;
+border-top-right-radius: 45% ;
+}
+
+
+.trendingNowSpan
+{ width : fit-content ;
+
+  padding : 4px ;
+  position: absolute ;
+  z-index: 5 ;
+  /* top : 50px ;
+  left : 45px ;  */
+  bottom : 5px ;
+  left  : 50px ; 
+}
+
+
+
+.trendingNow
+{/* background:  radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%); */
+  /* background-image: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), initial;
+  background-position-x: initial, initial;
+  background-position-y: initial, initial;
+  background-size: initial, initial;
+  background-repeat: initial, initial;
+  background-attachment: initial, initial;
+  background-origin: initial, initial;
+  background-clip: initial, initial; */ 
+
+  position: relative ;
+  z-index: 3;
+ width : 105% ;
+ height :98% ;
+ top : 8px ;
+ border-top-left-radius: 45.2%;
+ border-top-right-radius: 45.2%;
+ background:  radial-gradient(50% 500% at 50% -400%, rgba(64, 97, 231, 0.8) 80%, rgba(0, 0, 0, 0.8) 100%); 
+
+}
+
+/* .spotlight
+{
+  background-color: pink ;
+  width : 100% ;
+  height : 24% ;
+  position: relative;
+  z-index: 3;
+
+} */
+
+.bottomDiv{
+  background-color: rgb(0, 0, 0 , 1) ;
+  background: radial-gradient(50% 100% at 50% -88% ,rgba(53, 14,35,  1)  80% , rgba(0 ,0 , 0 , 1) 100%);
+  position : relative ;
+  bottom : 3px ;
+  width : 100vw ;
+  height : 257px;
+  padding-top : 3px ;
+}
+
+.selectCountry
+{ background-color: rgba(250, 250, 250 , 0.1);
+ border : 1px solid white ;
+ border-radius: 5px ;
+ color : white ;
+ width : 5 ;
+ position: absolute;
+ z-index: 3 ;
+ min-width: 85px ;
+ min-height: 19px;
+ padding : 2px ;
+ margin : 4px ; 
+ top : -12px  ;
+ margin : 7px ;
+}
+.selectMovies
+{ 
+  background-color: rgba(250, 250, 250 , 0.1) ;
+  border : 1px solid white ;
+  border-radius: 5px ;
+  width : 5;
+  position: absolute ;
+  z-index: 3 ;
+  min-width: 85px ;
+  min-height: 19px;
+  padding : 2px ;
+  margin : 7px ;
+  top : -12px ;
+  left : 92px ; 
+}
+.selectContainer
+{ 
+  width : 100% ;
+  position : relative ;
+  z-index: 0;
+  margin-top : 18px ;
+  margin-bottom: 15px ;
+  padding-top : 3px ;
+  padding-bottom: 5px ;
+  display : flex ;
+  flex-flow: row wrap ;
+
+}
+
+.cardsOuterContainer
+{
+ width : 98.8vw ;
+ height  : 220px ;
+ display: flex ;
+ flex-flow: row wrap ;
+ justify-content: flex-start;
+ position:  relative ;
+ z-index: 0;
+
+}
+
+.leftArrowContainer
+{background-color:  rgba(0, 0 , 0 , 0) ;
+
+ width: 42px ; 
+ height : 100% ; 
+ min-height: 218px ;
+ justify-self : flex-start ;
+ position: absolute ;
+ z-index: 5;
+ left : 5px ;
+ }
+
+.leftArrow
+{ width : 40px ; 
+  height : 216px ;
+ border-radius: 5px ;
+ border: 0px solid white;
+ background-color: rgba(45 , 45 , 45  ,  0.6);
+ position: relative;
+ top : 2.5px ;
+}
+
+.cardsOuterContainer
+{display: flex ;
+  flex-flow: row wrap ;
+  overflow-x : hidden ;
+  overflow-y: hidden  ;
+ width : 100% ;
+ max-height : 216px ;
+ min-height: 216px ;
+position: relative ;
+
+/* padding-left : 20px ;
+padding-right: 20px ; */
+ /* gap : 8px ; */
+
+ z-index: 1;
+}
+
+.spanContainer
+{ min-width : 1600px ;
+  height : 100% ;
+
+
+  display : flex ;
+  flex-flow : row  wrap ;
+  position : relative ;
+  z-index: 3 ;
+  /* right: 0px; */
+  transition : transform 0.3s ease ;
+
+
+}
+.cards{
+
+margin : 8px ;
+height : 200px ;
+
+min-width : 135px;
+
+border: 2px solid white ;
+border-radius : 8px ;
+box-shadow: 0px 0px 6px 3px white  ;
+position : relative ; 
+z-index: 5 ;
+
+
+}
+.netflixN
+{
+  position : relative ;
+  top : 2px ;
+  left: 2px ;
+  height : 20px; 
+  width : 20px ;
+  box-shadow: 0px 0px 5px 3px black ;   
+  border : 1px solid black ;
+  border-radius: 5px ;
+
+}
+
+.cardsOrder
+{position : absolute ;
+ height : fit-content ; 
+ width : fit-content;
+ bottom  : 16px ;
+ font-size : 28px ;
+ left : 2px ;
+  color : gold ;
+  border-radius: 5px ;
+  text-shadow: 0px 0px  8px  darkgoldenrod ;
+
+}
+.top10
+{
+ height : 45px ;
+ width : 45px ; 
+ position : absolute ;
+
+ object-fit: scale-down ;
+ object-position: center; 
+ border-radius: 80% ;
+ right : -1px ;
+ top : -1px ;
+
+
+}
+.recentlyAdded
+{position : absolute ;
+ bottom : 0px ;
+ width : 90% ;
+ text-align : center ;
+ background-color: red;
+ border-radius : 7px;   
+ right : 6px ;
+}
+
+.rightArrowContainer
+{background-color : rgba(0, 0, 0, 0);
+  width: 42px;
+  height: 100%;
+  /* justify-self: flex-end; */
+  position: absolute ;
+z-index: 5;
+right : 16px ;
+
+}
+.rightArrow
+{ width: 40px;
+  height : 216px ;
+ border-radius: 5px ;
+ border: 0px solid white;
+ background-color: rgba(45, 45 , 45,  0.6) ;
+
+ position: relative;
+ top : 2.5px ;
+}
+
+/* 
+.bottomDiv1
+{
+ position  :relative ;
+ background-color: black ;
+ margin: 5px ;
+ width : 100% ;
+ height : 60% ;
+
+ 
+
+} */
+
+
+
+
+
+
+
+.reasonsDivContainer
+{
+ display : flex ;
+ flex-flow: row wrap;
+ width : 100% ;
+ height: 220px;
+ position: relative ;
+ justify-content: space-evenly ;
+
+
+ /* min-width: 1501px ;
+ min-height : 235px ;
+ max-height:235px  ;  */
+ 
+}
+.reasonsDiv
+{
+ background : radial-gradient(100% 100% at 96% 96% ,rgba(38 , 14, 23 , 1) ,rgba(28 , 27 , 55 , 1)  );
+ width : 22% ;
+ height : 187px ;
+ margin : 5px ;
+ padding : 7px ;
+ border-radius: 5px ;
+ position: relative ;
+ transition : all 0.2s ease ;
+
+}
+
+
+.reasonsImage1
+{position : absolute ;
+ height : 60px ;
+ top : 125px ;
+ right : 8px ; 
+
+
+}
+
+.reasonsImage2
+{position : absolute ;
+  height : 60px ;
+  top : 125px ;
+  right : 8px ; 
+
+}
+
+.reasonsImage3
+{position : absolute ;
+  height : 60px ;
+  top : 125px ;
+  right : 8px ; 
+
+}
+
+.reasonsImage4
+{position : absolute ;
+  height : 60px ;
+  width : 60px ;
+  top : 132px ;
+  right : 8px ; 
+
+}
+
+
+
+.queryDivContainer
+{
+ width : 100%;
+ min-height : 350px ;
+ min-width : 350px ;
+ max-height : fit-content ; 
+display: flex;
+flex-flow: column wrap;
+align-content: center ; 
+position:  relative ;
+margin : 4px ;
+
+}
+
+.queryDiv
+{ width : 30% ;
+  min-width: 345px ;
+  min-height: 46px ;
+  height : 46px ;
+  overflow-y : hidden ;
+
+  margin : 5px ;
+  background-color: rgba(45 , 45 , 45 , 1);
+  border-radius: 5px ;
+  padding : 5px ;
+  box-sizing: border-box ;
+
+
+  padding-left: 7px ;
+  position:  relative ;
+
+  transition : min-height 0.3s ease ;
+
+
+}
+/* ominus : 8861 */
+
+.queryButton
+{background-color: rgba(0 , 0 , 0 , 0 );
+ color : white ; 
+  position: absolute ;
+ right : 3px ; 
+  top : 8px ;
+  height : 30px ;
+  font-size: 25px ;
+  width : 30px ; 
+  border : 1px solid rgba(249, 247, 247, 0.1) ;
+  border-radius : 5px ;
+}
+
+.bottomInput
+{width : 100% ;
+ min-width: 260px;
+ height : 100px ;
+ position: relative;
+
+}
+.email2
+{ background-color: rgba(0 , 0 , 0 , 0.7 ) ;
+  border : 1px  solid  rgba(255, 255, 255, 0.888) ;
+  border-radius: 5px ;
+  padding: 4px ;
+  padding-left: 6px ;
+  margin: 5px ;
+  margin-top : 10px ;
+ font-size: 15px;
+ filter: brightness(9);
+ position : relative;
+ display: block ;
+ width: 250px;
+ height: 40px ;
+
+}
+.getStarted2
+{background-color: red ;
+ height: 40px ;
+ width : 109px ;
+ border : 1px solid black ;
+ border-radius: 5px ;
+  display: block ;
+ margin: 7px ; 
+ font-size: 14px;
+ position : relative;
+ 
+}
+
+.footer
+{display: flex;
+  flex-flow: row wrap ;
+ position: relative ; 
+ line-height : 30px ;
+ width : 100% ;
+ height: 120px ;
+ min-width: 300px  ;
+ padding : 5px ;
+ margin : 4px ;
+
+
+ 
+ 
+}
+
+
+.lastGetStarted
+{background-color: red ;
+  width : 90% ;
+ min-height : 40px ;
+ max-height: 40px ;
+ position : relative;
+ top : 60px ;
+ margin-left : 55px ;
+ margin-right : 55px ;
+
+ border:  1px solid black ;
+ border-radius: 5px ;
+ box-shadow: 0px 0px  35px  5px black ;
+
+}
+
+
+
+.footerText
+{color : rgb(129, 125, 125);
+
+}
+
+
+
+
+
+@media (width < 1250px )
+   {.reasonsDiv
+    {width : 45% ;
+    }
+
+    .reasonsDivContainer
+    {height : 440px ;
+    }
+   }
+
+@media (width < 620px)
+   {.reasonsDivContainer
+    {height: 880px ;
+    }
+    .reasonsDiv
+    { width: 90% ;
+    }
+   }   
+
+
+
+
+
+.hidden
+{visibility: hidden ;
+
+}
+

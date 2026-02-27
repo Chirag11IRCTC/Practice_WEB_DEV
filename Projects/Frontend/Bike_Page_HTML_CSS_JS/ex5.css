@@ -1,0 +1,109 @@
+*{
+    padding:0px ;
+    box-sizing: border-box ;
+}
+body 
+{background-color: plum;
+display: flex; 
+flex-flow : column wrap ;
+/* align-items : space-evenly ;
+align-content: space-evenly ;
+justify-content: space-evenly ; */
+
+
+}
+header{
+    background-color: maroon; 
+    padding: 5px ;
+    margin : 0px ;
+    /* outline: 3px solid black ;    */
+    font-size : 10px ;
+    /* width : 96% ;
+    height : 10% ; */
+    width : 100% ;
+    position : sticky ;
+    top : 0px ;
+  
+
+}
+
+
+nav{
+
+
+    background-color:rgb(226, 100, 100) ;
+    font-size: 12px;
+
+}
+
+main{
+    background-color: white ;
+    height : 100% ;
+    overflow : auto ;
+    display : flex ;
+    flex-flow : row wrap ;
+    justify-content: space-around ;
+}
+
+main section:nth-child(1)
+{display : flex ;
+ flex-flow: row wrap ;   
+ justify-content : space-between ;  
+ 
+ align-content: space-around ;
+ width : 96% ;
+ height: 15em;
+
+ background-color: maroon ; 
+ margin : 5px ;
+ position : static ;
+
+}
+
+
+
+
+main section:nth-child(2)
+{background-color: rgb(232, 129, 129);
+
+ width : 96%;
+ height : 40rem ;
+ overflow-y : auto ;
+ white-space: wrap ;
+
+ /* text-wrap: wrap ; */
+ 
+
+}
+
+main>section:nth-child(1)>span
+{background-color: darkgrey ;
+ margin : 5px ;
+ height : 90% ;
+ width : 45% ; 
+}
+
+body>span
+{background-color: maroon ;
+ width: 50px ;
+ height :20px ;
+  position : fixed ;
+  bottom : 2vh ;
+  right : 2vw ;
+
+
+}
+
+
+
+
+footer{
+    background-color: black ;
+    color : grey ;
+}
+
+
+
+
+
+

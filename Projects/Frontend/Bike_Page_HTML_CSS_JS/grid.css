@@ -1,0 +1,58 @@
+main{
+
+    background-color: yellow ;
+    /* width : 100vw ; */
+    height : 80vh ;
+    border: 2px solid black ;
+    display: grid ;
+    grid-template-columns: repeat(8, 1fr) ; 
+    /* grid-template-rows: repeat(4, 1fr) ; */
+
+    justify-content:space-evenly ;
+      align-items: space-evenly ;
+    align-content: space-evenly ;
+    
+
+
+    grid-template-areas: "span11 span12 span13 span14 span15 span16 span16 span17 span18 " ;
+                           /* "s21 s22 s23 s24 s25 s26 s26 s27 s28 "
+                           "s31 s32 s32 s33 s34 s34 s34 s35 s36 s37 s38"
+                           "s41 s42 s43 s44 s45s s46 s47 s48 "; */
+
+
+
+}
+
+
+
+span{
+    display: inline-block ;
+    background-color: aqua;
+    border : 1px solid black ;
+
+    width : fit-content ;
+    height: fit-content ; 
+    
+}
+
+span:nth-child(1)
+{
+    grid-area: span11 ;
+}
+
+
+span:nth-child(2)
+{grid-area: span13;}
+
+span:nth-child(3)
+{grid-area: span15;}
+span:nth-child(4)
+{grid-area: span12;}
+span:nth-child(5)
+{grid-area: span14;}
+bspan:nth-child(6)
+{grid-area: span16 ;}
+span:nth-child(7)
+{grid-area: span17 ;}
+span:nth-child(8)
+{grid-area: span18 ;}
